@@ -1,3 +1,3 @@
 # scijava-parallel-mpi wiki
 
-## [Installation](https://github.com/fiji-hpc/scijava-parallel-mpi/wiki/Installation)
+## [How to Install and Run](How-to-Install-and-Run)
