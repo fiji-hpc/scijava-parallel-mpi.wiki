@@ -1,1 +1,3 @@
-Welcome to the scijava-parallel-mpi wiki!
+scijava-parallel-mpi wiki
+
+[Installation](https://github.com/fiji-hpc/scijava-parallel-mpi/wiki/Installation)
