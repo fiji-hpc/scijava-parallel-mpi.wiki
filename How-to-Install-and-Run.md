@@ -5,7 +5,9 @@ In order to provide Fiji an OpenMPI support we need to add ``scijava-parallel-mp
 To build the extension from the source codes, download the code from Github [`https://github.com/fiji-hpc/scijava-parallel-mpi`](https://github.com/fiji-hpc/scijava-parallel-mpi) and run `build.sh` script which will take care of compilation and installation of the final jar file into the default Fiji plugin directory.
 
 `git clone https://github.com/fiji-hpc/scijava-parallel-mpi`
+
 `cd scijava-parallel-mpi`
+
 `./build.sh`
 
 After the script is complete, you should be able to find the package installed in `Fiji.app/jars/scijava-parallel-mpi-1.0-SNAPSHOT.jar` 
