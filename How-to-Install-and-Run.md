@@ -37,3 +37,5 @@ Because Fiji internally uses threads, it is recommended to add `--bind-to none` 
 For the debugging purposes we can add additional options, where `--merge-stderr-to-stdout` merges stderr to stdout for each process, `--timestamp-output` puts timestamp to each line of output to stdout, stderr, and stddiag, `--tag-output` tags each line with the process jobid and MPI_COMM_WORLD rank of the process that generated the output, and the channel which generated it. Final command with debug outputs running on 2 nodes using OpenMPI can look like
 
 `mpirun -np 2 --bind-to none --tag-output --timestamp-output --merge-stderr-to-stdout ~/Fiji.app/ImageJ-linux64 --ij2 --headless --console --run scijava-parallel-mpi/scripts/canny.py 'input_path="/home/user/FluorescentCells.tif",output_path="output_canny.tif"'`
+
+![Running on Salomon cluster](https://github.com/fiji-hpc/scijava-parallel-mpi/raw/master/wiki/run_salomon.gif)
